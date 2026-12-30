@@ -138,7 +138,7 @@
 </section>
 <section class="section prose">
 <h2>How the information is used</h2>
-<p>Your details will be passed to a local licensed contractor who will contact you with a quote. FormSubmit processes the submission and delivers it to the inbox configured for this website.</p>
+<p>Your details will be passed to a local licensed contractor who will contact you with a quote. Web3Forms processes the submission and delivers it to the inbox configured for this website.</p>
 </section>
 <section class="section prose">
 <h2>Access and correction</h2>
@@ -154,13 +154,14 @@
   <p class="form-note">Your details will be passed to a local licensed contractor who will contact you with a quote.</p>
   
   <p class="email-block">Or email <a href="mailto:inquiries@restumpingballarat.au">inquiries@restumpingballarat.au</a>.</p>
-  <form action="https://formsubmit.co/inquiries@restumpingballarat.au" method="POST">
-    <input type="hidden" name="_subject" value="Restumping Ballarat quote request">
-    <input type="hidden" name="_next" value="https://restumpingballarat.au/thank-you.html">
-    <input type="hidden" name="_template" value="table">
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="d085e713-9099-47e5-94e1-292c397aa09b">
+    <input type="hidden" name="subject" value="New quote request – Restumping Ballarat (restumpingballarat.au)">
+    <input type="hidden" name="from_name" value="Restumping Ballarat">
+    <input type="hidden" name="redirect" value="http://restumpingballarat.au/thank-you.html">
     <input type="hidden" name="site" value="restumpingballarat.au">
     <input type="hidden" name="page" value="privacy.html">
-    <label class="hp">Leave blank<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+    <input type="checkbox" name="botcheck" class="hidden" style="display:none">
     <label for="name-privacy.html">Name</label>
     <input id="name-privacy.html" name="name" type="text" autocomplete="name" required>
     <label for="phone-privacy.html">Phone</label>

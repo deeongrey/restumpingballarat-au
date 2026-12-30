@@ -3,6 +3,6 @@
   "baseUrl": "https://restumpingballarat.au",
   "email": "inquiries@restumpingballarat.au",
   "phone": "",
-  "formEndpoint": "https://formsubmit.co",
+  "formEndpoint": "https://api.web3forms.com/submit",
   "testimonials": []
 }
