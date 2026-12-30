@@ -1,0 +1,13 @@
+:root {
+  --ink: #1c2830;
+  --muted: #4d5c66;
+  --paper: #f4f1ea;
+  --card: #ffffff;
+  --line: #e2dbd0;
+  --brand: #1e4a63;
+  --brand-dark: #16384c;
+  --brand-soft: #e7eef2;
+  --accent: #b45309;
+  --font: "Source Sans 3", "Segoe UI", sans-serif;
+  --display: "Fraunces", Georgia, serif;
+}
